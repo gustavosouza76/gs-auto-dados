@@ -14,3 +14,13 @@ e um resumo em `anp/meta.json`.
 - Cada posto: `cnpj`, `nome`, `endereco`, `bairro`, `cep`, `municipio`, `bandeira` e `precos`
   (`produto: [preço em R$, data da coleta]`). Produtos: gasolina, gasolina_aditivada, etanol,
   diesel_s10, diesel_s500, gnv, glp (R$ por 13 kg).
+
+## inmet/
+
+Avisos meteorológicos ativos do INMET (tempestade, chuvas intensas, ventos, baixa umidade...),
+em versão compacta para o GS Auto avisar o motorista quando a rota passa por uma área com aviso.
+
+- Fonte: [INMET, Avisos Meteorológicos](https://alertas2.inmet.gov.br) (API pública `apiprevmet3.inmet.gov.br/avisos/ativos`).
+- Atualização: GitHub Actions a cada 30 minutos, arquivo `.github/workflows/inmet.yml`.
+- Cada aviso: `descricao`, `severidade` (Perigo Potencial, Perigo, Grande Perigo), `inicio` e `fim`
+  (horário de Brasília), `estados`, `riscos`, `instrucoes` e `poligonos` (anéis externos, [lon, lat], 3 casas).
