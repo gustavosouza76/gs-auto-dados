@@ -56,6 +56,7 @@ footer .bar{flex-direction:column;align-items:flex-start;gap:2px}
 <tr><td>Contatos do celular</td><td>Lidos na hora, não guardados nem enviados</td><td>Achar a pessoa quando você diz "liga para..."</td><td>Execução do serviço pedido (art. 7º, V)</td><td>Não ficam guardados</td></tr>
 <tr><td>Localização (GPS)</td><td>Usada na hora; só fica guardada dentro das gravações</td><td>Somar os km rodados e marcar as gravações</td><td>Execução do serviço pedido (art. 7º, V)</td><td>Não fica guardada fora das gravações</td></tr>
 <tr><td>Dados do carro (fabricante, modelo, ano, combustíveis, km, revisões, calibragem) e respostas do checklist</td><td>No celular. No servidor do GS Auto (Google Firebase, São Paulo) só se você ligar a opção</td><td>Lembrar revisões e entender o uso para melhorar o app</td><td>Consentimento (art. 7º, I)</td><td>Até você desligar a opção ou apagar o perfil</td></tr>
+<tr><td>Modo avançado (opcional): sua chave de API, as frases ouvidas e os nomes da agenda parecidos com o que você falou</td><td>A chave fica só no celular, cifrada pelo Android. As frases e esses nomes vão para a Anthropic (Claude) só quando o modo grátis não entende ou num pedido de ligação. Números de telefone não vão</td><td>Entender o comando e achar o contato pelo apelido</td><td>Consentimento (art. 7º, I), ao ativar com a sua chave</td><td>A chave, até você remover. O GS Auto não guarda as frases</td></tr>
 <tr><td>Sua voz ao tocar em Falar</td><td>Reconhecimento de voz do próprio Android</td><td>Entender o comando</td><td>Execução do serviço pedido (art. 7º, V)</td><td>Não fica guardada pelo GS Auto</td></tr>
 </table></div>
 
@@ -67,6 +68,7 @@ footer .bar{flex-direction:column;align-items:flex-start;gap:2px}
 <ul>
 <li><strong>Reconhecimento de voz do Android:</strong> o app pede ao Android para reconhecer a fala no próprio celular. Se o pacote de voz em português não estiver instalado, o Android pode enviar o áudio ao Google para reconhecer, conforme a <a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener">política do Google</a>.</li>
 <li><strong>App do Claude:</strong> o botão Claude só abre o app do Claude, na sua própria conta. O que você conversa lá segue a <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">política da Anthropic</a>.</li>
+<li><strong>Modo avançado (Claude, da Anthropic):</strong> só se você ativar em Ajustes, com a sua própria chave de API. O celular envia direto à Anthropic, sem passar por servidor do GS Auto, e o uso é cobrado na sua conta da Anthropic, conforme a <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">política da Anthropic</a>. Para parar: Ajustes &gt; Trocar ou remover a chave &gt; Remover.</li>
 <li><strong>Conector GS Auto no Claude:</strong> quando você pede uma rota, o Claude envia ao conector a origem e o destino. O conector consulta serviços de mapa, trânsito e clima (OpenStreetMap, OSRM, TomTom, Open-Meteo, INMET e ANP) e não guarda nada.</li>
 <li><strong>Esta página:</strong> usa o Google Analytics para contar visitas, sem sinais de publicidade. O app não usa o Analytics.</li>
 </ul>
@@ -87,7 +89,7 @@ footer .bar{flex-direction:column;align-items:flex-start;gap:2px}
 </main>
 <footer><div class="bar">
 <div>© 2026-2027 GSS Consultoria · GS Auto. Todos os direitos reservados.</div>
-<div>Última atualização: 26/12/2026</div>
+<div>Última atualização: 27/12/2026</div>
 </div></footer>
 <script>(function(){var e=["gustavoweb","gmail.com"].join("@"),a=document.getElementById("mail");a.href="mailto:"+e+"?subject=GS%20Auto%20-%20privacidade";a.textContent=e})();</script>
 </body>
